@@ -73,7 +73,7 @@ jobs:
       - name: Install & Verify TypeScript Bindings
         working-directory: bindings/ts
         run: |
-          npm ci
+          npm install
           npm run typecheck
           npm run build
           npm test
