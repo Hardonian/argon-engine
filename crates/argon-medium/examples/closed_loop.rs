@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Minimal closed-loop physical stabilization example.
 
 use argon_kernel::{PersistentGridConfig, PlasticityConfig};

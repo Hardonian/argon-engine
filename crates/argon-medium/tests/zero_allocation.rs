@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Allocation regression coverage for the warmed-up physical control loop.
 
 use argon_kernel::{PersistentGridConfig, PlasticityConfig};

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Bare-metal hardware abstraction layer for the Argon execution engine.
 //! Provides persistent PTX assembly generation for NVIDIA SM80+ architectures
 //! and a deterministic, cache-line-aligned CPU simulation fallback for ARM64/Termux.
@@ -762,7 +763,11 @@ mod tests {
         Ok(())
     }
 }
-pub mod recursion_guard;
+/// Structural in-toto attestation validation.
 pub mod attestation;
-pub mod signed_receipt;
+/// Structural Zeo parity wire validation.
 pub mod parity_check;
+/// Fail-closed recursion and capability authorization.
+pub mod recursion_guard;
+/// Structural signed receipt validation.
+pub mod signed_receipt;

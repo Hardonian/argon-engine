@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Model check for the release/acquire publication protocol used by SPSC slots.
 //!
 //! This target opts out of leak detection — see [`__lsan_default_options`].

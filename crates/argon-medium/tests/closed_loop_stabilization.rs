@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! End-to-end stabilization coverage for the physical sensory-motor loop.
 
 use argon_kernel::{PersistentGridConfig, PlasticityConfig};

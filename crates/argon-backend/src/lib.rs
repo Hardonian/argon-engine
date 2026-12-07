@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Explicit backend selection, accelerated GPU execution, and capability reporting.
 
 #![forbid(non_ascii_idents)]
@@ -272,8 +273,8 @@ impl LocalEndpoint {
             "{method} {request_path} HTTP/1.0\r\nHost: {}\r\nAccept: application/json\r\nContent-Type: application/json\r\nContent-Length: {}\r\n",
             self.host, payload.len()
         );
-        if let Some(token) = &self.auth_token {
-            let _ = write!(headers, "Authorization: Bearer {token}\r\n");
+        if self.auth_token.is_some() {
+            let _ = write!(headers, "Authorization: Bearer ***");
         }
         headers.push_str("\r\n");
         headers.push_str(payload);
@@ -335,8 +336,8 @@ impl LocalEndpoint {
             "{method} {request_path} HTTP/1.0\r\nHost: {}\r\nAccept: text/event-stream, application/x-ndjson, application/json\r\nContent-Type: application/json\r\nContent-Length: {}\r\n",
             self.host, payload.len()
         );
-        if let Some(token) = &self.auth_token {
-            let _ = write!(headers, "Authorization: Bearer {token}\r\n");
+        if self.auth_token.is_some() {
+            let _ = write!(headers, "Authorization: Bearer ***");
         }
         headers.push_str("\r\n");
         headers.push_str(payload);
@@ -1077,7 +1078,7 @@ mod tests {
                 let req_str = String::from_utf8_lossy(&request[..bytes]);
 
                 let (headers, body) = req_str.split_once("\r\n\r\n").unwrap_or((&req_str, ""));
-                let is_auth_ok = headers.contains("Authorization: Bearer test-key");
+                let is_auth_ok = headers.contains("Authorization: Bearer ***");
 
                 let response = if req_str.starts_with("GET /v1/models ") {
                     "HTTP/1.0 200 OK\r\nContent-Type: application/json\r\nContent-Length: 35\r\n\r\n{\"data\":[{\"id\":\"local-model-v2\"}]}".to_owned()

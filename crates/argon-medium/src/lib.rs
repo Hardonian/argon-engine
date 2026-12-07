@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Continuous coupled-oscillator physical plant for closing Argon's
 //! sensory-motor loop.
 
