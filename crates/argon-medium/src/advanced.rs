@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Heterogeneous graph-lattice plant and deterministic sensor/actuator effects.
 
 use crate::MediumError;

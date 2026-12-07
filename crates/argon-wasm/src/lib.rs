@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Zero-serialization WebAssembly (`wasm32-unknown-unknown`) linear-memory bridge
 //! with hardware SIMD128 acceleration when compiled for WASM targets and portable
 //! 4-lane vector unrolling on native ARM64 / `x86_64` hosts.

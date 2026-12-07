@@ -1,3 +1,4 @@
+<!-- SPDX-License-Identifier: MIT OR Apache-2.0 -->
 # Argon WASM raw interface
 
 Build with `cargo build -p argon-wasm --target wasm32-unknown-unknown --release`.

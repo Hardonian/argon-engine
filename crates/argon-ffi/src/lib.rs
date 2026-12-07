@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Strict C-ABI boundary for zero-copy native (Node-API / Deno FFI / C++) and WASM integrations.
 //! Guarantees panic-free FFI boundaries and explicit status code propagation.
 

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Reproducible run, benchmark, inspect, and replay CLI for Argon Engine.
 
 #![forbid(non_ascii_idents)]

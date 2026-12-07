@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Independent double-precision reference plant for numerical validation.
 
 use crate::{MediumConfig, MediumError};

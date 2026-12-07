@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Deterministic stability sweep across integration and lattice coefficients.
 
 use argon_medium::{CoupledOscillatorMedium, MediumConfig, MediumError};

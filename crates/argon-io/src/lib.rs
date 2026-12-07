@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Hardware-in-the-loop transport traits, streaming persistence, and an emulated device.
 
 #![forbid(non_ascii_idents)]

@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Accelerated execution backends for Vulkan, Metal, and AMD `ROCm`/HIP.
 //!
 //! Provides hardware compute shaders and verified resident execution engines

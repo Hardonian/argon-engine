@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT OR Apache-2.0
 //! Asynchronous execution graph coordinator, lock-free Single-Producer Single-Consumer (SPSC)
 //! ring-buffer allocator, and continuous control scheduling loop for Argon.
 
