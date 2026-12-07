@@ -9,7 +9,7 @@ jobs:
   triton-parity:
     runs-on: [self-hosted, linux, x64, cuda]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: nvidia-smi
       - run: python3 -m pip install numpy torch triton
       - run: python3 kernels/triton/persistent_sram_ff.py
